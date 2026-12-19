@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CodeAlpha Language Translator</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header><div class="logo">Aa</div><div><p class="eyebrow">CODEALPHA PROJECT</p><h1>Language Translator</h1><p class="sub">Translate words, sentences and paragraphs in seconds.</p></div></header>
+    <section class="translator card">
+      <div class="language-row">
+        <label>From<select id="sourceLang"></select></label>
+        <button class="swap" id="swapBtn" title="Swap languages" aria-label="Swap languages">⇄</button>
+        <label>To<select id="targetLang"></select></label>
+      </div>
+      <div class="text-grid">
+        <div class="text-panel"><div class="panel-head"><span>Original text</span><span id="charCount">0 / 5000</span></div>
+          <textarea id="sourceText" maxlength="5000" placeholder="Type or paste text here..."></textarea>
+          <div class="actions"><button class="light" id="clearBtn">Clear</button><button class="light" id="listenSource">🔊 Listen</button></div>
+        </div>
+        <div class="text-panel result"><div class="panel-head"><span>Translation</span><span id="status">Ready</span></div>
+          <textarea id="translatedText" placeholder="Your translation will appear here..." readonly></textarea>
+          <div class="actions"><button class="light" id="copyBtn">Copy</button><button class="light" id="listenResult">🔊 Listen</button></div>
+        </div>
+      </div>
+      <button class="primary" id="translateBtn">Translate text <span>→</span></button>
+      <p class="note">Translation powered by the MyMemory Translation API. Internet connection required.</p>
+      <p id="message" class="message" role="status"></p>
+    </section>
+    <footer>Built as a CodeAlpha Language Translator project.</footer>
+  </main><script src="script.js"></script>
+</body></html>
